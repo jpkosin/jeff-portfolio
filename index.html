@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeff Kosinski — Creative Director, Editor, Motion Designer</title>
+  <meta name="description" content="Jeff Kosinski is a creative director, editor and motion designer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="home">
+
+  <section class="reel-section" id="reel-section">
+    <div class="reel-stage" id="reel-stage">
+      <header class="site-header">
+        <a class="name" href="./">Jeff Kosinski</a>
+        <nav><a class="lab" href="#work">Work</a><a class="lab" href="#intro">About</a><a class="lab" href="#footer">Contact</a></nav>
+      </header>
+      <div class="reel-box" id="reel-box"></div>
+      <a class="reel-sound lab" id="reel-sound" href="#" hidden>Watch with sound ↗</a>
+      <div class="scroll-hint lab">Scroll ↓</div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="intro row" id="intro">
+      <div class="main">
+        <p class="rise" id="intro-1"></p>
+        <p class="rise d1" id="intro-2" style="color: var(--mute)"></p>
+      </div>
+      <aside class="side">
+        <div class="rise d2"><div class="lab">Reel</div><div id="reel-label"></div></div>
+        <div class="rise d3"><div class="lab">Currently</div><div id="currently"></div></div>
+      </aside>
+      <div class="clients rise d3"><div class="lab">Clients</div><ul id="clients"></ul></div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="lab ruled work-head"><span id="work-title">Selected work</span><button type="button" class="lab link" id="show-all" hidden>Show all ×</button></div>
+      <p class="empty" id="work-empty" hidden>Work for this client is coming soon.</p>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <footer class="site-footer" id="footer"></footer>
+  </div>
+
+  <script src="https://player.vimeo.com/api/player.js"></script>
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
